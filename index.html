@@ -8,16 +8,16 @@
 <link rel="icon" href="theatre-logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
-<link rel="stylesheet" href="one-stage.css"><script defer src="archive-eras.js"></script><link rel="stylesheet" href="stage-atmosphere.css"><script defer src="stage-atmosphere.js"></script><link rel="stylesheet" href="theatre-acts.css"><script defer src="theatre-acts.js"></script></head>
+<link rel="stylesheet" href="one-stage.css"><script defer src="archive-nav-model-v1.js"></script><link rel="stylesheet" href="stage-atmosphere.css"><script defer src="stage-atmosphere.js"></script><link rel="stylesheet" href="theatre-acts.css"><script defer src="theatre-acts.js"></script><link rel="stylesheet" href="model-pavilion-v1.css"><script defer src="model-fabric-v1.js"></script><script defer src="model-viewer-v1.js"></script></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="bar theatre-nav"><span class="show-progress" aria-hidden="true"></span>
  <div class="shell bar-inner">
   <a class="brand" href="#" aria-label="Нюрбинский театр, наверх"><img class="brand-logo" src="theatre-logo.png" alt="" width="42" height="42"><span>Нюрбинский<br> театр</span></a>
-  <nav aria-label="Разделы сайта"><a href="#films" data-main-section="films" aria-current="location">Видеозал</a><a href="#history" data-main-section="history">История</a><a href="#stage" data-main-section="stage">Спектакли</a><a href="#people" data-main-section="people">Артисты</a></nav>
+  <nav aria-label="Разделы сайта"><a href="#films" data-main-section="films" aria-current="location">Видеозал</a><a href="#history" data-main-section="history">История</a><a href="#stage" data-main-section="stage">Спектакли</a><a href="#people" data-main-section="people">Артисты</a><a href="#model" data-main-section="model">3D-модель</a></nav>
  </div>
 </header>
-<main id="main"><div class="page-fabric" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 1600 850" preserveAspectRatio="xMidYMid slice"><g class="fold-primary"><path class="fabric-1" d="M-340 924C170 756 346 596 616 316S1087-53 1690-213L1845-74C1268 38 1075 162 831 423S358 864-248 1103Z"/><path class="fabric-2" d="M-260 875C312 666 410 558 669 289S1118-59 1718-207L1778-149C1207-12 1033 101 779 369S324 812-214 996Z"/><path class="fabric-3" d="M-256 852C297 651 395 536 660 265S1122-74 1700-228L1745-204C1184-55 1004 43 750 308S319 755-229 897Z"/></g><g class="fold-secondary"><path class="fabric-4" d="M583 1000C784 852 961 675 1070 461S1371 115 1785 3L1874 85C1520 186 1345 337 1199 558S931 883 789 1003Z"/><path class="fabric-seam" d="M596 1010C808 864 980 693 1098 474S1403 134 1841 19"/><path class="fabric-seam low" d="M666 1045C933 872 1043 688 1143 509S1425 196 1866 75"/></g></svg></div>
+<main id="main"><div id="show-curtain" aria-hidden="true"></div><div id="scroll-score" aria-hidden="true"></div><div class="page-fabric" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 1600 850" preserveAspectRatio="xMidYMid slice"><g class="fold-primary"><path class="fabric-1" d="M-340 924C170 756 346 596 616 316S1087-53 1690-213L1845-74C1268 38 1075 162 831 423S358 864-248 1103Z"/><path class="fabric-2" d="M-260 875C312 666 410 558 669 289S1118-59 1718-207L1778-149C1207-12 1033 101 779 369S324 812-214 996Z"/><path class="fabric-3" d="M-256 852C297 651 395 536 660 265S1122-74 1700-228L1745-204C1184-55 1004 43 750 308S319 755-229 897Z"/></g><g class="fold-secondary"><path class="fabric-4" d="M583 1000C784 852 961 675 1070 461S1371 115 1785 3L1874 85C1520 186 1345 337 1199 558S931 883 789 1003Z"/><path class="fabric-seam" d="M596 1010C808 864 980 693 1098 474S1403 134 1841 19"/><path class="fabric-seam low" d="M666 1045C933 872 1043 688 1143 509S1425 196 1866 75"/></g></svg></div>
  <section class="hero" aria-labelledby="main-title">
 <div class="wide-fabric" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 1600 850" preserveAspectRatio="xMidYMid slice"><g class="fold-primary"><path class="fabric-1" d="M-340 924C170 756 346 596 616 316S1087-53 1690-213L1845-74C1268 38 1075 162 831 423S358 864-248 1103Z"/><path class="fabric-2" d="M-260 875C312 666 410 558 669 289S1118-59 1718-207L1778-149C1207-12 1033 101 779 369S324 812-214 996Z"/><path class="fabric-3" d="M-256 852C297 651 395 536 660 265S1122-74 1700-228L1745-204C1184-55 1004 43 750 308S319 755-229 897Z"/></g><g class="fold-secondary"><path class="fabric-4" d="M583 1000C784 852 961 675 1070 461S1371 115 1785 3L1874 85C1520 186 1345 337 1199 558S931 883 789 1003Z"/><path class="fabric-seam" d="M596 1010C808 864 980 693 1098 474S1403 134 1841 19"/><path class="fabric-seam low" d="M666 1045C933 872 1043 688 1143 509S1425 196 1866 75"/></g></svg></div><div class="stage-background" aria-hidden="true"><i></i><i></i></div><div class="lighting-rig" aria-hidden="true"><i></i><i></i></div><div class="stage-grain" aria-hidden="true"></div>
   <div class="hero-decor" aria-hidden="true"></div>
@@ -87,6 +87,42 @@
 <p id="error" role="alert" hidden>Архив не загрузился. Попробуйте обновить страницу.</p><noscript>Для просмотра архива включите JavaScript.</noscript>
 <p class="archive-credits">Редактор проекта: Мария Семенова. Составители: Валентина Николаева, Юрий Макаров, Анисья Колесова, Дарья Тартакынова, Александра Комогорцева.</p>
 </div>
+<section class="architecture" id="model" aria-labelledby="model-title">
+  <div class="architecture-film" aria-hidden="true"></div>
+  <div class="shell architecture-content">
+    <div class="architecture-head">
+      <div><p class="eyebrow"><span></span> Архитектурный павильон</p>
+        <h2 id="model-title">Театр <em>в объёме</em></h2></div>
+      <p>Поверните макет, чтобы рассмотреть фасад, белую ажурную арку, крышу и площадь перед театром.</p>
+    </div>
+    <div class="model-room" id="model-room" data-view="front" data-ready="no">
+      <div class="model-stage" id="model-stage" tabindex="0" aria-label="Трёхмерная модель Нюрбинского театра. Стрелки вращают, плюс и минус приближают, Home возвращает к фасаду." aria-describedby="model-help">
+        <div class="model-grid" aria-hidden="true"></div>
+        <picture id="model-still"><img src="theatre-3d.webp" alt="Архитектурный макет театра: светлая башня, белая арка и площадь" width="1036" height="714" loading="eager"></picture>
+        <span class="model-tag" aria-hidden="true"><i></i> 360°</span>
+      </div>
+      <div class="model-hud">
+        <div>
+          <div class="model-angles" role="group" aria-label="Ракурс модели">
+            <button type="button" class="model-btn" data-pose="front" aria-pressed="true">Фасад</button>
+            <button type="button" class="model-btn" data-pose="air" aria-pressed="false">С высоты</button>
+            <button type="button" class="model-btn" data-pose="side" aria-pressed="false">С другой стороны</button>
+          </div>
+          <p id="model-help">Потяните пальцем или мышью, чтобы повернуть.</p>
+        </div>
+        <div class="model-tools" role="group" aria-label="Управление моделью">
+          <button type="button" class="model-btn zoom-btn" data-zoom="in" aria-label="Приблизить">+</button>
+          <button type="button" class="model-btn zoom-btn" data-zoom="out" aria-label="Отдалить">−</button>
+          <button type="button" class="model-btn" id="model-spin" aria-pressed="false">Автооблёт</button>
+        </div>
+      </div>
+    </div>
+    <div class="model-caption">
+      <p id="model-status" role="status">Макет по фотографиям и съёмке с дрона. Пропорции приблизительные.</p>
+      <button type="button" class="model-aerial" data-film="theatre-above">Смотреть съёмку с дрона</button>
+    </div>
+  </div>
+</section>
 </main>
 <footer><div class="shell footer-inner"><div><p class="eyebrow">Видеозал и архив</p><p class="footer-title">Нюрбинский театр</p></div><p>Государственное бюджетное учреждение Республики Саха (Якутия)<br>«Нюрбинский государственный передвижной драматический театр»</p><a class="return-link" href="#main">К началу <span aria-hidden="true">↑</span></a></div></footer>
 <dialog id="player" aria-labelledby="player-title"><div class="player-panel"><div class="dialog-head"><div><p class="eyebrow" id="player-category"></p><h2 id="player-title"></h2></div><button class="close" type="button" aria-label="Закрыть видео" data-close="player">×</button></div><video id="media" controls playsinline preload="metadata"></video><p id="player-note" aria-live="polite"></p><div class="player-tools"><button class="action action-ink" id="copy-film" type="button">Скопировать ссылку на запись</button><a id="open-film" class="subtle">Открыть файл</a></div></div></dialog>
