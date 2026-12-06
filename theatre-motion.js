@@ -2,7 +2,7 @@
 for(const button of document.querySelectorAll('.motion-switch')){
  const hero=button.closest('.hero');
  const apply=value=>{
-  hero.dataset.motion=value;'off'===value?(button.textContent='▷'):(button.textContent='Ⅱ');
+  hero.dataset.motion=value;button.textContent='';
   button.setAttribute('aria-label',value==='off'?'Включить фоновую анимацию':'Приостановить фоновую анимацию');
   button.title=button.getAttribute('aria-label');
  };

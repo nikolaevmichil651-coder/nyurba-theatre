@@ -12,3 +12,5 @@
 @keyframes stage-curtain{from{transform:translate(-42%,55%) rotate(-8deg);opacity:0}to{transform:translate(0) rotate(-17deg);opacity:1}}
 @media(max-width:550px){.hero>.motion-switch{right:7px;bottom:7px;min-width:31px;min-height:31px}.stage-motion:after{bottom:-19%;width:135%}}
 @media(prefers-reduced-motion:reduce){.stage-motion:before,.stage-motion:after{animation:none!important}.hero>.motion-switch{display:none!important}}
+.hero>.motion-switch::before{content:"";width:10px;height:12px;border:solid #fff4df;border-width:0 3px;box-sizing:border-box}
+.hero[data-motion="off"]>.motion-switch::before{width:0;height:0;margin-left:2px;border-width:6px 0 6px 9px;border-color:transparent transparent transparent #fff4df}
