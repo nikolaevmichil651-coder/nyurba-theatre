@@ -8,24 +8,26 @@
 <link rel="icon" href="theatre-logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
-</head>
+<link rel="stylesheet" href="theatre-motion.css"><script defer src="theatre-motion.js"></script></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="bar">
  <div class="shell bar-inner">
   <a class="brand" href="#" aria-label="Нюрбинский театр, наверх"><img class="brand-logo" src="theatre-logo.png" alt="" width="42" height="42"><span>Нюрбинский<br>театр</span></a>
-  <nav aria-label="Разделы сайта"><a href="#films">Видеозал</a><a href="#history">История</a><a href="#album">Фотоархив</a></nav>
+  <nav aria-label="Разделы сайта"><a href="#films">Видеозал</a><a href="#history">История</a><a href="archive.html">Архив</a></nav>
  </div>
 </header>
 <main id="main">
  <section class="hero" aria-labelledby="main-title">
+<div class="stage-motion" aria-hidden="true"></div>
+<button type="button" class="motion-switch" aria-label="Приостановить фоновую анимацию" hidden>Ⅱ</button>
   <div class="hero-decor" aria-hidden="true"></div>
   <div class="shell hero-grid">
    <div class="hero-content">
     <p class="eyebrow hero-label"><span></span> Юбилейный видеозал</p>
     <h1 id="main-title">Театр, который<br> объединяет<br> <em>поколения</em></h1>
     <p class="hero-description">От первых лет до сегодняшней сцены. Архивные записи, фрагменты выступлений и люди Нюрбинского театра.</p>
-    <div class="hero-actions"><a class="action action-gold" href="#films">Войти в видеозал</a><a class="subtle" href="#history">История театра</a></div>
+    <div class="hero-actions"><a class="action action-gold" href="#films">Смотреть 13 видео</a><a class="subtle" href="archive.html">Открыть архив</a></div>
    </div>
    <div class="hero-art">
     <img class="facade" src="facade.webp" alt="Фасад Нюрбинского театра с узорной белой аркой" fetchpriority="high" width="1600" height="1059">
@@ -69,7 +71,7 @@
   </div>
  </section>
  <section class="album shell" id="album" aria-labelledby="album-title">
-  <div class="section-head reveal"><div><p class="eyebrow"><span></span> Из юбилейного журнала</p><h2 id="album-title">Фотоархив</h2></div><p>От первых постановок до юбилейного выпуска.</p></div>
+  <div class="section-head reveal"><div><p class="eyebrow"><span></span> Из юбилейного журнала</p><h2 id="album-title">Фотоархив</h2></div><p>От первых постановок до юбилейного выпуска. <a href="archive.html">Вся фотохроника, спектакли и артисты →</a></p></div>
   <div class="gallery reveal">
    <button type="button" data-photo="0"><img src="founders.webp" alt="" loading="lazy"><span>У истоков театра</span></button>
    <button type="button" data-photo="1"><img src="first-show.webp" alt="" loading="lazy"><span>«Поднятая целина»</span></button>

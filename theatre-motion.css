@@ -1,0 +1,14 @@
+/* A stage wash behind the typography; never covers the actual photographs. */
+.stage-motion{position:absolute;inset:0;pointer-events:none;overflow:hidden;isolation:isolate;z-index:0}
+.stage-motion:before,.stage-motion:after{content:"";position:absolute;pointer-events:none}
+.stage-motion:before{inset:-35% -28%;background:radial-gradient(ellipse at 34% 30%,#eac39a26 0%,#bca1c91a 23%,transparent 55%),radial-gradient(ellipse at 80% 75%,#9b486c40 0%,transparent 55%);transform-origin:56% 65%;animation:stage-light 13s ease-in-out infinite alternate}
+.stage-motion:after{height:39%;width:110%;bottom:-27%;left:-24%;transform:rotate(-17deg);transform-origin:5% 50%;background:repeating-linear-gradient(180deg,#9b587b24 0 18px,#b2798b10 18px 35px,transparent 35px 52px);animation:stage-curtain 1.45s cubic-bezier(.16,.76,.25,1) both}
+.hero>.shell.hero-grid,.hero>.wrap.hero-grid{position:relative;z-index:1}
+.hero>.motion-switch{position:absolute;right:max(12px,calc((100vw - 1200px)/2));bottom:10px;display:inline-grid;place-items:center;min-width:36px;min-height:36px;border:1px solid #fff9;color:#fff4df;background:#262a41d9;border-radius:100%;font-size:13px;font-weight:700;line-height:1;z-index:2}
+.hero>.motion-switch[hidden]{display:none}
+.hero[data-motion="off"]>.stage-motion:before{animation-play-state:paused}
+.hero[data-motion="off"]>.stage-motion:after{animation:none}
+@keyframes stage-light{from{transform:translate(-5%,-3%) rotate(-12deg) scale(1.05);opacity:.56}to{transform:translate(10%,4%) rotate(9deg) scale(1.2);opacity:1}}
+@keyframes stage-curtain{from{transform:translate(-42%,55%) rotate(-8deg);opacity:0}to{transform:translate(0) rotate(-17deg);opacity:1}}
+@media(max-width:550px){.hero>.motion-switch{right:7px;bottom:7px;min-width:31px;min-height:31px}.stage-motion:after{bottom:-19%;width:135%}}
+@media(prefers-reduced-motion:reduce){.stage-motion:before,.stage-motion:after{animation:none!important}.hero>.motion-switch{display:none!important}}
