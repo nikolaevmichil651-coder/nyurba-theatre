@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нюрбинский театр · Видеозал</title>
+<meta name="description" content="Видеозал юбилейного журнала Нюрбинского театра: архив, выступления и театр сегодня.">
+<meta name="theme-color" content="#1d2339">
+<link rel="icon" href="theatre-logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="bar">
+ <div class="shell bar-inner">
+  <a class="brand" href="#" aria-label="Нюрбинский театр, наверх"><img class="brand-logo" src="theatre-logo.png" alt="" width="42" height="42"><span>Нюрбинский<br>театр</span></a>
+  <nav aria-label="Разделы сайта"><a href="#films">Видеозал</a><a href="#history">История</a><a href="#album">Фотоархив</a></nav>
+ </div>
+</header>
+<main id="main">
+ <section class="hero" aria-labelledby="main-title">
+  <div class="hero-decor" aria-hidden="true"></div>
+  <div class="shell hero-grid">
+   <div class="hero-content">
+    <p class="eyebrow hero-label"><span></span> Юбилейный видеозал</p>
+    <h1 id="main-title">Театр, который<br> объединяет<br> <em>поколения</em></h1>
+    <p class="hero-description">От первых лет до сегодняшней сцены. Архивные записи, фрагменты выступлений и люди Нюрбинского театра.</p>
+    <div class="hero-actions"><a class="action action-gold" href="#films">Войти в видеозал</a><a class="subtle" href="#history">История театра</a></div>
+   </div>
+   <div class="hero-art">
+    <img class="facade" src="facade.webp" alt="Фасад Нюрбинского театра с узорной белой аркой" fetchpriority="high" width="1600" height="1059">
+    <div class="ribbon" aria-hidden="true"></div>
+    <div class="anniversary"><span>60</span><div>лет<br>Нюрбинскому<br>театру</div></div>
+    <button class="hero-film" type="button" data-film="theatre-above"><i class="play" aria-hidden="true"></i><span>Театр<br>с высоты</span></button>
+   </div>
+  </div>
+ </section>
+ <section class="screening shell" id="films" aria-labelledby="films-title">
+  <div class="section-head reveal">
+   <div><p class="eyebrow"><span></span> Смотреть</p><h2 id="films-title">Видеозал</h2></div>
+   <p>Выбери запись, чтобы открыть плеер. Видео не запускаются сами.</p>
+  </div>
+  <div class="featured reveal" id="featured" hidden>
+   <button class="feature-photo" type="button" data-film="ysyakh-1987" aria-label="Смотреть архивное видео: Ысыах Нюрбинского театра, 1987"><img src="ysyakh-1987.webp" alt="" loading="lazy"><i class="play play-large" aria-hidden="true"></i></button>
+   <div class="feature-text"><p class="eyebrow">Из архива</p><h3>Ысыах театра.<br>1987 год</h3><p>Запись театрального Ысыаха. Здесь праздник можно увидеть глазами тех, кто был рядом.</p><button class="action action-ink" type="button" data-film="ysyakh-1987">Смотреть запись</button></div>
+  </div>
+  <div class="filters reveal">
+   <div class="chips" role="group" aria-label="Фильтр видео">
+    <button type="button" data-category="all" aria-pressed="true">Все видео</button><button type="button" data-category="archive" aria-pressed="false">Архив и кино</button><button type="button" data-category="stage" aria-pressed="false">Сцена и чтения</button><button type="button" data-category="theatre" aria-pressed="false">Театр сегодня</button>
+   </div>
+   <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.4"/><path d="m16 16 4 4"/></svg><span class="sr">Найти по названию</span><input id="query" type="search" placeholder="Поиск по названию" autocomplete="off"></label>
+  </div>
+  <p id="count" class="count" aria-live="polite">Загружаем видеозал…</p>
+  <div class="videos" id="video-list"></div>
+  <noscript><p>Для фильтров и плеера включите JavaScript. <a href="videos.json">Список записей</a>.</p></noscript>
+ </section>
+ <section class="history" id="history" aria-labelledby="history-title">
+  <div class="shell history-grid">
+   <div class="history-art reveal"><img src="founders.webp" width="900" height="600" alt="Групповой архивный снимок выпускников Щепкинского училища" loading="lazy"><p>Выпускники Щепкинского училища, открывшие Нюрбинский театр. 1966 год.</p></div>
+   <div class="history-copy reveal">
+    <p class="eyebrow"><span></span> По материалам юбилейного журнала</p>
+    <h2 id="history-title">От истоков<br>к новой сцене</h2>
+    <ol class="timeline">
+      <li><time datetime="1940">1940</time><p>В Нюрбе открылся Второй государственный колхозный театр.</p></li>
+      <li><time datetime="1966">1966</time><p>Выпускники Щепкинского училища открыли Нюрбинский театр. День рождения театра отмечают 22 августа, в день показа «Поднятой целины».</p></li>
+      <li><time datetime="2022">2022</time><p>Театр переехал в новое здание с белой узорной аркой.</p></li>
+    </ol>
+   </div>
+  </div>
+ </section>
+ <section class="album shell" id="album" aria-labelledby="album-title">
+  <div class="section-head reveal"><div><p class="eyebrow"><span></span> Из юбилейного журнала</p><h2 id="album-title">Фотоархив</h2></div><p>От первых постановок до юбилейного выпуска.</p></div>
+  <div class="gallery reveal">
+   <button type="button" data-photo="0"><img src="founders.webp" alt="" loading="lazy"><span>У истоков театра</span></button>
+   <button type="button" data-photo="1"><img src="first-show.webp" alt="" loading="lazy"><span>«Поднятая целина»</span></button>
+   <button type="button" data-photo="2"><img src="facade.webp" alt="" loading="lazy"><span>Современное здание</span></button>
+  </div>
+ </section>
+</main>
+<footer><div class="shell footer-inner"><div><p class="eyebrow">Юбилейный видеозал</p><p class="footer-title">Нюрбинский театр</p></div><p>Государственное бюджетное учреждение Республики Саха (Якутия)<br>«Нюрбинский государственный передвижной драматический театр»</p><a href="#main">К началу</a></div></footer>
+<dialog id="player" aria-labelledby="player-title"><div class="player-panel"><div class="dialog-head"><div><p class="eyebrow" id="player-category"></p><h2 id="player-title"></h2></div><button class="close" type="button" aria-label="Закрыть видео" data-close="player">×</button></div><video id="media" controls playsinline preload="metadata"></video><p id="player-note" aria-live="polite"></p><div class="player-tools"><button class="action action-ink" id="copy-film" type="button">Скопировать ссылку на запись</button><a id="open-film" class="subtle">Открыть файл</a></div></div></dialog>
+<dialog id="lightbox" aria-labelledby="photo-title"><div class="photo-panel"><div class="dialog-head"><h2 id="photo-title"></h2><button class="close" type="button" aria-label="Закрыть фотографию" data-close="lightbox">×</button></div><img id="photo" alt=""><div class="photo-footer"><button id="prev" type="button">Назад</button><span id="photo-info" aria-live="polite"></span><button id="next" type="button">Дальше</button></div></div></dialog>
+</body></html>
