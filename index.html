@@ -3,44 +3,48 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Нюрбинский театр · Видеозал</title>
-<meta name="description" content="Видеозал юбилейного журнала Нюрбинского театра: архив, выступления и театр сегодня.">
+<meta name="description" content="Нюрбинский театр: видеозал, история, репертуар и четыре поколения артистов.">
 <meta name="theme-color" content="#1d2339">
 <link rel="icon" href="theatre-logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
-<link rel="stylesheet" href="theatre-motion.css"><script defer src="theatre-motion.js"></script></head>
+<link rel="stylesheet" href="one-stage.css"><script defer src="one-stage.js"></script><script defer src="unified-archive.js"></script></head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
-<header class="bar">
+<header class="bar theatre-nav">
  <div class="shell bar-inner">
-  <a class="brand" href="#" aria-label="Нюрбинский театр, наверх"><img class="brand-logo" src="theatre-logo.png" alt="" width="42" height="42"><span>Нюрбинский<br>театр</span></a>
-  <nav aria-label="Разделы сайта"><a href="#films">Видеозал</a><a href="#history">История</a><a href="archive.html">Архив</a></nav>
+  <a class="brand" href="#" aria-label="Нюрбинский театр, наверх"><img class="brand-logo" src="theatre-logo.png" alt="" width="42" height="42"><span>Нюрбинский<br> театр</span></a>
+  <nav aria-label="Разделы сайта"><a href="#films" data-main-section="films" aria-current="location">Видеозал</a><a href="#history" data-main-section="history">История</a><a href="#stage" data-main-section="stage">Спектакли</a><a href="#people" data-main-section="people">Артисты</a></nav>
  </div>
 </header>
 <main id="main">
  <section class="hero" aria-labelledby="main-title">
-<div class="stage-motion" aria-hidden="true"></div>
-<button type="button" class="motion-switch" aria-label="Приостановить фоновую анимацию" hidden>Ⅱ</button>
+<div class="stage-background" aria-hidden="true"><i></i><i></i></div>
   <div class="hero-decor" aria-hidden="true"></div>
   <div class="shell hero-grid">
    <div class="hero-content">
-    <p class="eyebrow hero-label"><span></span> Юбилейный видеозал</p>
+    <p class="eyebrow hero-label"><span></span> Видеозал · 13 записей</p>
     <h1 id="main-title">Театр, который<br> объединяет<br> <em>поколения</em></h1>
-    <p class="hero-description">От первых лет до сегодняшней сцены. Архивные записи, фрагменты выступлений и люди Нюрбинского театра.</p>
-    <div class="hero-actions"><a class="action action-gold" href="#films">Смотреть 13 видео</a><a class="subtle" href="archive.html">Открыть архив</a></div>
+    <p class="hero-description">Спектакли, архивные съёмки и люди Нюрбинской сцены.</p>
+    <div class="hero-actions"><a class="action action-gold" href="#films">Смотреть 13 видео</a><a class="subtle" href="#history">История театра</a></div>
    </div>
    <div class="hero-art">
-    <img class="facade" src="facade.webp" alt="Фасад Нюрбинского театра с узорной белой аркой" fetchpriority="high" width="1600" height="1059">
+    <div class="arch-window"><img class="facade" src="facade.webp" alt="Фасад Нюрбинского театра с узорной белой аркой" fetchpriority="high" width="1600" height="1059">
+     <div class="arch-curtains" aria-hidden="true"><i></i><i></i></div>
+     <div class="arch-light" aria-hidden="true"></div>
+    </div>
+    <div class="arch-outline" aria-hidden="true"></div>
     <div class="ribbon" aria-hidden="true"></div>
     <div class="anniversary"><span>60</span><div>лет<br>Нюрбинскому<br>театру</div></div>
     <button class="hero-film" type="button" data-film="theatre-above"><i class="play" aria-hidden="true"></i><span>Театр<br>с высоты</span></button>
+   <button class="replay-stage" type="button" hidden><span aria-hidden="true">↻</span> Повторить открытие</button>
    </div>
   </div>
  </section>
  <section class="screening shell" id="films" aria-labelledby="films-title">
   <div class="section-head reveal">
-   <div><p class="eyebrow"><span></span> Смотреть</p><h2 id="films-title">Видеозал</h2></div>
-   <p>Выбери запись, чтобы открыть плеер. Видео не запускаются сами.</p>
+   <div><p class="eyebrow"><span></span> 01 / Смотреть</p><h2 id="films-title">Видеозал</h2></div>
+   <p>Архивные записи, фрагменты спектаклей и театр сегодня. Выберите запись, чтобы открыть плеер.</p>
   </div>
   <div class="featured reveal" id="featured" hidden>
    <button class="feature-photo" type="button" data-film="ysyakh-1987" aria-label="Смотреть архивное видео: Ысыах Нюрбинского театра, 1987"><img src="ysyakh-1987.webp" alt="" loading="lazy"><i class="play play-large" aria-hidden="true"></i></button>
@@ -56,30 +60,24 @@
   <div class="videos" id="video-list"></div>
   <noscript><p>Для фильтров и плеера включите JavaScript. <a href="videos.json">Список записей</a>.</p></noscript>
  </section>
- <section class="history" id="history" aria-labelledby="history-title">
-  <div class="shell history-grid">
-   <div class="history-art reveal"><img src="founders.webp" width="900" height="600" alt="Групповой архивный снимок выпускников Щепкинского училища" loading="lazy"><p>Выпускники Щепкинского училища, открывшие Нюрбинский театр. 1966 год.</p></div>
-   <div class="history-copy reveal">
-    <p class="eyebrow"><span></span> По материалам юбилейного журнала</p>
-    <h2 id="history-title">От истоков<br>к новой сцене</h2>
-    <ol class="timeline">
-      <li><time datetime="1940">1940</time><p>В Нюрбе открылся Второй государственный колхозный театр.</p></li>
-      <li><time datetime="1966">1966</time><p>Выпускники Щепкинского училища открыли Нюрбинский театр. День рождения театра отмечают 22 августа, в день показа «Поднятой целины».</p></li>
-      <li><time datetime="2022">2022</time><p>Театр переехал в новое здание с белой узорной аркой.</p></li>
-    </ol>
-   </div>
-  </div>
+<section class="archive-banner" id="album" aria-labelledby="archive-banner-title">
+ <div class="shell archive-banner-grid">
+  <figure><img src="founders.webp" width="900" height="600" alt="Выпускники Щепкинского училища" loading="lazy"><figcaption>Выпускники Щепкинского училища, 1966 год.</figcaption></figure>
+  <div><p class="eyebrow"><span></span> 02 / Из юбилейного журнала</p><h2 id="archive-banner-title">Память <em>сцены</em></h2>
+  <p>Первые труппы, постановки и люди, которые создавали театр. Из юбилейного журнала к 60-летию театра.</p></div>
+ </div>
  </section>
- <section class="album shell" id="album" aria-labelledby="album-title">
-  <div class="section-head reveal"><div><p class="eyebrow"><span></span> Из юбилейного журнала</p><h2 id="album-title">Фотоархив</h2></div><p>От первых постановок до юбилейного выпуска. <a href="archive.html">Вся фотохроника, спектакли и артисты →</a></p></div>
-  <div class="gallery reveal">
-   <button type="button" data-photo="0"><img src="founders.webp" alt="" loading="lazy"><span>У истоков театра</span></button>
-   <button type="button" data-photo="1"><img src="first-show.webp" alt="" loading="lazy"><span>«Поднятая целина»</span></button>
-   <button type="button" data-photo="2"><img src="facade.webp" alt="" loading="lazy"><span>Современное здание</span></button>
-  </div>
- </section>
+ <div class="collection shell" id="collection">
+<nav class="switch" aria-label="Разделы архива"><a href="#history" data-section="history"><small>01</small> История</a><a href="#stage" data-section="stage"><small>02</small> Спектакли</a><a href="#people" data-section="people"><small>03</small> Артисты</a></nav>
+<section id="history" class="pane" aria-labelledby="history-heading"><div class="intro"><div><p class="eyebrow">ФОТОХРОНИКА</p><h2 id="history-heading">От истоков</h2></div><p>Первые коллективы, здания, гастроли и события театральных сезонов. Год относится к разделу хроники; точная дата отдельного кадра указана только там, где она есть в исходных материалах.</p></div><nav id="timeline" class="year-nav" aria-label="Перейти к разделу хроники"></nav><div id="chron"></div></section>
+<section id="stage" class="pane" aria-labelledby="stage-heading" hidden><div class="intro"><div><p class="eyebrow">РЕПЕРТУАР</p><h2 id="stage-heading">На сцене</h2></div><p>Первый спектакль 1966 года и постановки из юбилейного журнала. Фото привязаны к спектаклю только там, где есть подпись. Остальные кадры открываются в фотохронике.</p></div><div class="tools"><label>Найти спектакль <input id="stage-query" type="search" placeholder="Например, Шинель"></label><label>Год <select id="stage-year"><option value="">Все годы</option></select></label></div><p id="stage-count" class="result" aria-live="polite"></p><div id="stages" class="stage-grid"></div></section>
+<section id="people" class="pane" aria-labelledby="people-heading" hidden><div class="intro"><div><p class="eyebrow">КАРТОТЕКА</p><h2 id="people-heading">Лица театра</h2></div><p>Четыре поколения артистов. В основу деления легла исследовательская работа Таисии Михайловой «Четыре поколения сцены».</p></div><div class="tools"><label>Найти артиста <input id="people-query" type="search" placeholder="Имя или фамилия"></label><label>Поколение <select id="people-gen"><option value="">Все поколения</option><option value="1">I · 1940–1949</option><option value="2">II · 1966–1980</option><option value="3">III · 1980–1999</option><option value="4">IV · С 2000 года</option></select></label></div><p id="people-count" class="result" aria-live="polite"></p><div id="portraits"></div></section>
+<p id="error" role="alert" hidden>Архив не загрузился. Попробуйте обновить страницу.</p><noscript>Для просмотра архива включите JavaScript.</noscript>
+<p class="archive-credits">Редактор проекта: Мария Семенова. Составители: Валентина Николаева, Юрий Макаров, Анисья Колесова, Дарья Тартакынова, Александра Комогорцева.</p>
+</div>
 </main>
-<footer><div class="shell footer-inner"><div><p class="eyebrow">Юбилейный видеозал</p><p class="footer-title">Нюрбинский театр</p></div><p>Государственное бюджетное учреждение Республики Саха (Якутия)<br>«Нюрбинский государственный передвижной драматический театр»</p><a href="#main">К началу</a></div></footer>
+<footer><div class="shell footer-inner"><div><p class="eyebrow">Видеозал и архив</p><p class="footer-title">Нюрбинский театр</p></div><p>Государственное бюджетное учреждение Республики Саха (Якутия)<br>«Нюрбинский государственный передвижной драматический театр»</p><a href="#main">К началу</a></div></footer>
 <dialog id="player" aria-labelledby="player-title"><div class="player-panel"><div class="dialog-head"><div><p class="eyebrow" id="player-category"></p><h2 id="player-title"></h2></div><button class="close" type="button" aria-label="Закрыть видео" data-close="player">×</button></div><video id="media" controls playsinline preload="metadata"></video><p id="player-note" aria-live="polite"></p><div class="player-tools"><button class="action action-ink" id="copy-film" type="button">Скопировать ссылку на запись</button><a id="open-film" class="subtle">Открыть файл</a></div></div></dialog>
 <dialog id="lightbox" aria-labelledby="photo-title"><div class="photo-panel"><div class="dialog-head"><h2 id="photo-title"></h2><button class="close" type="button" aria-label="Закрыть фотографию" data-close="lightbox">×</button></div><img id="photo" alt=""><div class="photo-footer"><button id="prev" type="button">Назад</button><span id="photo-info" aria-live="polite"></span><button id="next" type="button">Дальше</button></div></div></dialog>
+<dialog id="viewer" aria-labelledby="caption"><div class="viewer"><div class="viewer-toolbar"><span id="image-count" aria-live="polite"></span><button id="close" type="button" aria-label="Закрыть фото">×</button></div><img id="large" alt=""><p id="caption"></p><div class="viewer-controls"><button id="back" type="button">← Назад</button><button id="archive-next" type="button">Дальше →</button></div></div></dialog>
 </body></html>
